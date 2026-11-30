@@ -451,8 +451,6 @@ NOW爆谷,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-baogu
 NOW星影,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
 NOW华剧,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
 NOW紫金,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
-CM+,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-cmjia
-
 凤凰中文,https://cc.123.rr.kg/163189/fhzw
 翡翠台,https://cc.123.rr.kg/163189/fct
 无线新闻台,https://cc.123.rr.kg/163189/wxxwt
