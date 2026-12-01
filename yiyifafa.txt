@@ -570,16 +570,24 @@ TVB Plus,https://smt.1678520.xyz/163189/tvbp
 咪咕4K-2(限移动网络),http://r.jdshipin.com/Lqdwf
 
 极速港台2,#genre#,DE=3
-盗源狗si全家 全家下地狱
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+TVB Plus,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 
 翡翠台,http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
 翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1
+凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3
+凤凰资讯,https://iptv.raind.fun/fengshows-info.flv?live=1
+凤凰中文,https://iptv.raind.fun/fengshows-chinese.flv?live=1
+凤凰香港,https://iptv.raind.fun/fengshows-hongkong.flv?live=1
 凤凰资讯480p,http://ccav.zone.id/php/fh.php?id=1
 凤凰中文480p,http://ccav.zone.id/php/fh.php?id=2
 凤凰香港480p,http://ccav.zone.id/php/fh.php?id=3
@@ -1106,31 +1114,22 @@ NewKID4,https://stream.ads.ottera.tv/playlist.m3u8?network_id=872
 RNA,http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
 
 广东荔枝网,#genre#
-广东卫视,http://ok351.okayvpn.com:3000/gd_guangdongweishi/playlist.m3u8
-广东珠江,http://ok351.okayvpn.com:3000/gd_guangdongzhujiang/playlist.m3u8
-广东新闻,http://ok351.okayvpn.com:3000/gd_guangdongxinwen/playlist.m3u8
-广东民生,http://ok351.okayvpn.com:3000/gd_guangdongminsheng/playlist.m3u8
-广东体育,http://ok351.okayvpn.com:3000/gd_guangdongtiyu/playlist.m3u8
-大湾区卫视,http://ok351.okayvpn.com:3000/gd_dawanquweishi/playlist.m3u8
-大湾区卫视（海外版）,http://ok351.okayvpn.com:3000/gd_dawanquweishi_haiwai/playlist.m3u8
-广东影视,http://ok351.okayvpn.com:3000/gd_guangdongyingshi/playlist.m3u8
-4K超高清,http://ok351.okayvpn.com:3000/gd_4kchaogaoqing/playlist.m3u8
-广东少儿,http://ok351.okayvpn.com:3000/gd_guangdongshaoer/playlist.m3u8
-嘉佳卡通,http://ok351.okayvpn.com:3000/gd_jiajiakatong/playlist.m3u8
-岭南戏曲,http://ok351.okayvpn.com:3000/gd_lingnanxiqu/playlist.m3u8
-广东移动,http://ok351.okayvpn.com:3000/gd_guangdongyidong/playlist.m3u8
-广东台经典剧,http://ok351.okayvpn.com:3000/gd_jingdianju/playlist.m3u8
-纪录片,http://ok351.okayvpn.com:3000/gd_jilupian/playlist.m3u8
-健康,http://ok351.okayvpn.com:3000/gd_jiankang/playlist.m3u8
-GRTN生活频道,http://ok351.okayvpn.com:3000/gd_grtnshenghuo/playlist.m3u8
-金鹰卡通,http://ok351.okayvpn.com:3000/mg_jykt/playlist.m3u8
-湖南经视,http://ok351.okayvpn.com:3000/mg_hnjs/playlist.m3u8
-湖南娱乐,http://ok351.okayvpn.com:3000/mg_hnyl/playlist.m3u8
-湖南电影,http://ok351.okayvpn.com:3000/mg_hndy/playlist.m3u8
-湖南都市,http://ok351.okayvpn.com:3000/mg_hnds/playlist.m3u8
-湖南电视剧,http://ok351.okayvpn.com:3000/mg_hndsj/playlist.m3u8
-金鹰纪实,http://ok351.okayvpn.com:3000/mg_jyjs/playlist.m3u8
-湖南爱晚,http://ok351.okayvpn.com:3000/mg_hnaw/playlist.m3u8
+广东珠江,https://iptv.raind.fun/proxy/gdtv-44.m3u8
+广东体育,https://iptv.raind.fun/proxy/gdtv-47.m3u8
+广东卫视,https://iptv.raind.fun/proxy/gdtv-43.m3u8
+广东新闻,https://iptv.raind.fun/proxy/gdtv-45.m3u8
+广东民生,https://iptv.raind.fun/proxy/gdtv-48.m3u8
+广东影视,https://iptv.raind.fun/proxy/gdtv-53.m3u8
+广东少儿,https://iptv.raind.fun/proxy/gdtv-54.m3u8
+嘉佳卡通,https://iptv.raind.fun/proxy/gdtv-66.m3u8
+岭南戏曲,https://iptv.raind.fun/proxy/gdtv-15.m3u8
+广东4K超高清,https://iptv.raind.fun/proxy/gdtv-16.m3u8
+广东4K超高清,https://iptv.raind.fun/proxy/gdtv-74.m3u8
+广东纪录片,https://iptv.raind.fun/proxy/gdtv-94.m3u8
+广东健康,https://iptv.raind.fun/proxy/gdtv-99.m3u8
+广东台经典剧,https://iptv.raind.fun/proxy/gdtv-100.m3u8
+大湾区卫视（海外版）,https://iptv.raind.fun/proxy/gdtv-46.m3u8
+大湾区卫视,https://iptv.raind.fun/proxy/gdtv-51.m3u8
 
 广东影视,http://k.061899.xyz/k.php?id=gdys
 广东珠江,http://k.061899.xyz/k.php?id=gdzj
