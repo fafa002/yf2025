@@ -1,0 +1,389 @@
+香港,#genre#
+TVB经典,http://127.0.0.1:58009/live/tvb.ts
+Now新闻,http://127.0.0.1:58009/live/now.ts
+HOY资讯 HD,http://127.0.0.1:58009/live/hoy-hd.ts
+Now直播,http://127.0.0.1:58009/live/now-390.ts
+Now668,http://127.0.0.1:58009/live/now668.ts
+Now财经,http://127.0.0.1:58009/live/now-543.ts
+翡翠台 HD,http://127.0.0.1:58009/live/ch544.ts
+翡翠 PLUS,http://127.0.0.1:58009/live/plus.ts
+ViuTV HD,http://127.0.0.1:58009/live/viutv-hd.ts
+互動新聞 HD,http://127.0.0.1:58009/live/ch547.ts
+明珠台,http://127.0.0.1:58009/live/ch549.ts
+RTHK 32,http://127.0.0.1:58009/live/rthk-32.ts
+TVB 星河,http://127.0.0.1:58009/live/tvb-551.ts
+蓮花衛視,http://127.0.0.1:58009/live/ch556.ts
+星空衛視,http://127.0.0.1:58009/live/ch557.ts
+Channel V,http://127.0.0.1:58009/live/channel-v.ts
+陽光衛視,http://127.0.0.1:58009/live/ch625.ts
+HOY 76 HD,http://127.0.0.1:58009/live/hoy-76-hd.ts
+有线18台,http://127.0.0.1:58009/live/ch10179.ts
+鳳凰香港HD,http://127.0.0.1:58009/live/ch2834150.ts
+VIU6 HD,http://127.0.0.1:58009/live/viu6-hd.ts
+
+香港频道,#genre#
+翡翠台 HD,C38://544
+翡翠 PLUS,C38://545
+ViuTV HD,C38://546
+互动新闻 HD,C38://547
+明珠台,C38://549
+TVB经典,C38://2
+TVB 星河,C38://551
+Now直播,C38://390
+Now668,C38://528
+有线18台,C38://10179
+RTHK 32,C38://550
+凤凰香港HD,C38://2834150
+VIU6 HD,C38://2834195
+HOY 76 HD,C38://626
+HOY 78 HD,C38://326
+TVB娱乐新闻,C38://2834185
+8 TV,C38://10136
+欢喜台,C38://2834174
+电影频道,#genre#
+HBO HD,C38://501
+HBO Hits HD,C38://502
+HBO Family HD,C38://503
+HBO Signature HD,C38://504
+Showcase Movie,C38://506
+影迷数位电影 HD,C38://508
+MCE HD,C38://509
+Hits Movie HD,C38://537
+Cinemax HD,C38://7
+Warner HD,C38://1740
+好莱坞 HD,C38://1741
+HITS HD,C38://555
+AMC HD,C38://10148
+Catchplay HD,C38://10159
+Thrill惊悚台,C38://10160
+CInemaWorld HD,C38://10187
+美亚电影 HD,C38://568
+都市剧场 HD,C38://571
+龙华洋片 HD,C38://573
+龙华电影 HD,C38://574
+东森电影 HD,C38://590
+东森洋片 HD,C38://591
+纬来电影 HD,C38://605
+天映电影,C38://621
+龙祥电影 HD,C38://622
+美亚粤语电影 HD,C38://305
+壹电影HD,C38://231
+天映电影HD,C38://5
+靖天电影 HD,C38://10149
+靖天映画 HD,C38://225
+CHC HD,C38://572
+CHC动作 HD,C38://10268
+CHC家庭 HD,C38://10267
+采昌 HD,C38://2834167
+
+新闻频道,#genre#
+CNN HD,C38://539
+BBC HD,C38://540
+BBC World News,C38://1742
+Fox News HD,C38://260
+Euro News HD,C38://274
+Sky News HD,C38://541
+Asia News HD,C38://653
+CNBC HD,C38://636
+Blooomberg HD,C38://637
+France 24,C38://652
+凤凰资讯HD,C38://2834149
+凤凰卫视HD,C38://2834148
+Now新闻,C38://230
+Now财经,C38://543
+HOY资讯 HD,C38://326
+中天新闻HD,C38://586
+东森新闻HD,C38://592
+东森财经 HD,C38://593
+三立新闻 HD,C38://600
+中视新闻HD,C38://615
+民视新闻 HD,C38://616
+华视新闻,C38://617
+年代新闻 HD,C38://10155
+壹新闻HD,C38://10219
+非凡新闻 HD,C38://614
+TVBS新闻HD,C38://2834154
+
+体育频道,#genre#
+Euro Sports HD,C38://527
+Skynet HD 1,C38://716
+Skynet HD 2,C38://717
+Skynet HD 5,C38://718
+Skynet HD 6,C38://719
+Golf HD,C38://525
+ESPN HD,C38://300
+Bein Sports 1 HD,C38://10167
+Bein Sports 2 HD,C38://10168
+J SPORTS 1 HD,C38://1027
+J SPORTS 2 HD,C38://1028
+J SPORTS 3 HD,C38://1029
+J SPORTS 4 HD,C38://1030
+博斯高球HD,C38://635
+博斯高球2 HD,C38://624
+博斯无限HD,C38://577
+博斯运动HD,C38://10158
+博斯运动2 HD,C38://10191
+博斯网球 HD,C38://10166
+博斯魅力 HD,C38://505
+DAZN1 HD,C38://1735
+DAZN2 HD,C38://2834156
+DAZN3 HD,C38://569
+ELTA体育1 HD,C38://530
+ELTA体育2 HD,C38://10225
+ELTA体育3 HD,C38://2834165
+ELTA体育4 HD,C38://2834184
+广东体育 HD,C38://553
+纬来体育HD,C38://608
+CCTV5 体育 HD,C38://631
+劲爆体育 HD,C38://377
+五星体育HD,C38://157
+风云足球,C38://191
+Trace Sport HD,C38://2834171
+
+少儿卡通频道,#genre#
+Cartoonito HD,C38://578
+东森幼幼 HD,C38://589
+DreamWork HD,C38://270
+Animax HD,C38://642
+CN卡通中文,C38://643
+Carton Netork,C38://644
+Moonbug,C38://645
+Disney,C38://646
+Momo亲子 HD,C38://392
+Davinc HD,C38://2834164
+Nick Asia HD,C38://10188
+Nick Junior,C38://10192
+金鹰卡通 ,C38://10280
+龙华卡通,C38://10241
+靖洋卡通 HD,C38://2834166
+爱放 HD,C38://2834160
+
+中国大陆频道,#genre#
+CCTV1 HD,C38://712
+CCTV2 HD,C38://189
+CCTV3 HD,C38://182
+CCTV4 HD,C38://176
+CCTV5 HD,C38://710
+CCTV5+ HD,C38://382
+CCTV6 HD,C38://384
+CCTV7 HD,C38://235
+CCTV8 HD,C38://383
+CCTV9 HD,C38://234
+CCTV10 HD,C38://159
+CCTV11 HD,C38://237
+CCTV12 HD,C38://239
+CCTV13 新闻,C38://183
+CCTV14 HD,C38://241
+CCTV15 HD,C38://242
+CCTV 17 HD,C38://720
+CCTV 4K,C38://387
+湖南卫视HD,C38://372
+浙江卫视HD,C38://379
+江苏卫视HD,C38://389
+北京卫视HD,C38://388
+广东卫视HD,C38://374
+深圳卫视HD,C38://373
+安徽卫视HD,C38://245
+辽宁卫视HD,C38://365
+河北卫视 HD ,C38://10291
+吉林卫视 HD ,C38://10290
+江西卫视 HD ,C38://10289
+旅游卫视HD ,C38://10253
+上海电视剧HD,C38://375
+东方卫视HD,C38://378
+生活时尚 HD,C38://366
+金鹰纪实,C38://244
+东方娱乐HD,C38://380
+黑龙江卫视HD,C38://381
+乐游 HD,C38://386
+东方影视 HD,C38://375
+贵州卫视 HD,C38://391
+新闻综合 HD,C38://163
+劲爆体育,C38://377
+第一财经 HD,C38://154
+大湾区卫视,C38://403
+山东卫视HD,C38://181
+天津卫视HD,C38://232
+珠江台,C38://552
+
+境外国际频道,#genre#
+iTV HD,C38://1743
+iTV 2,C38://1744
+iTV 3,C38://10161
+iTV 4,C38://10162
+Discovery Asia,C38://516
+Disovery SC HD,C38://517
+History HD,C38://538
+Global Trekker HD,C38://264
+TechStorm HD,C38://511
+BBC Cbeeies,C38://2834190
+BBC Earth,C38://2834191
+BBC Lifestyle,C38://2834192
+麦哲伦 HD,C38://570
+Love Nature,C38://8
+DW,C38://647
+TV5,C38://648
+TVE,C38://649
+Rai Italia,C38://650
+Australia,C38://651
+Aljazeera,C38://276
+俄罗斯RTR,C38://2834188
+Rock Action HD,C38://513
+PET Club HD,C38://515
+EVE HD,C38://518
+DMAX HD,C38://519
+TLC,C38://520
+Travel HD,C38://521
+Food Asia HD,C38://536
+LUXE HD,C38://542
+动物星球,C38://628
+AFC HD,C38://265
+犯罪侦查HD,C38://2834153
+Channel 4 HD,C38://2834152
+Channel 5 HD,C38://10243
+Discovery,C38://2834170
+Lifetime HD,C38://1734
+HGTV HD,C38://10135
+INULTRA HD,C38://2834172
+Fashion TV,C38://630
+MTV Live HD,C38://272
+Trace Urban HD,C38://2834187
+Mezzo Live HD,C38://10144
+
+
+
+台湾频道,#genre#
+台视HD,C38://563
+中视HD,C38://564
+华视HD,C38://567
+民视HD,C38://583
+民视台湾 HD,C38://565
+公视HD,C38://566
+公视2 HD,C38://581
+台视新闻 HD,C38://579
+台视综合台,C38://618
+中视Bravio,C38://580
+中视经典,C38://619
+TVBS HD,C38://2834168
+TVBS欢乐HD,C38://2834169
+TVBS娱乐 HD,C38://2834169
+中天综合HD,C38://584
+中天娱乐HD,C38://585
+东森综合 HD,C38://587
+东森戏剧 HD,C38://588
+三立台湾 HD,C38://597
+三立都会台 HD,C38://598
+三立戏剧HD,C38://10141
+三立财经HD,C38://10226
+八大戏剧 HD,C38://601
+八大综合 HD,C38://602
+八大第一台 HD,C38://603
+八大娱乐,C38://604
+纬来综合,C38://606
+纬来戏剧,C38://607
+纬来日本,C38://610
+纬来育乐,C38://609
+纬来高清HD,C38://2834163
+超视 HD,C38://611
+国兴卫视,C38://612
+JET,C38://613
+年代Much HD,C38://10186
+壹电视综合,C38://599
+大爱 HD,C38://627
+靖洋戏剧 HD,C38://223
+靖洋卡通 HD,C38://2834166
+靖天电影 HD,C38://10149
+靖天映画 HD,C38://225
+寰宇HD,C38://2834151
+ELTA HD,C38://1733
+爱尔达影剧HD,C38://10154
+MOMOTV HD,C38://10157
+霹雳台,C38://510
+东风卫视HD,C38://10153
+美食星球HD,C38://10245
+EYE旅游HD,C38://10151
+居家生活频道,C38://10190
+ELTV英语学习 HD,C38://2834161
+采昌 HD,C38://2834167
+爱放 HD,C38://2834160
+
+日韩频道,#genre#
+NHK,C38://654
+NHK HD,C38://655
+NHK 総合 HD,C38://656
+NHK Eテレ HD,C38://657
+BS 钓鱼 HD,C38://658
+KBS HD,C38://659
+MBC HD,C38://2834155
+SBS HD,C38://6
+KBS World,C38://10137
+KBS 2 HD,C38://561
+韩国娱乐 HD,C38://575
+tvN HD,C38://576
+WOWOWシネマ,C38://1012
+WOWOWプライム,C38://1008
+WOWOWライブ,C38://1011
+MTV日本 HD,C38://1033
+Music On,C38://1101
+
+东南亚频道,#genre#
+GMA-7,C38://2834145
+TV5 Philippin,C38://278
+TV1,C38://10175
+TV3,C38://10174
+TV9,C38://10177
+NTN7,C38://10176
+BNC,C38://6008
+Channel 8,C38://6001
+Vasantham,C38://6002
+Okto,C38://6003
+Suria,C38://6004
+Channel U,C38://6005
+Channel 5,C38://6006
+News,C38://6007
+星空卫视,C38://557
+Channel V,C38://558
+MTV HD,C38://560
+莲花卫视,C38://556
+阳光卫视,C38://625
+
+成人频道_1122,#genre#
+彩虹E台 HD,C38://2102
+彩虹电影 HD,C38://2101
+Happy HD,C38://2037
+K频道 HD,C38://2115
+Sonsee 1松视 HD,C38://2108
+Sonsee 2松视 HD,C38://2109
+Sonsee 3松视 HD,C38://2110
+Sonsee 4松视 HD,C38://2111
+潘多拉玩美 HD,C38://2005
+潘多拉粉红 HD,C38://2006
+JStar 极限电影 HD,C38://2012
+香蕉台HD,C38://2034
+惊艳成人电影台HD,C38://2035
+HOT HD,C38://2014
+Hi Play,C38://2036
+花花公子,C38://2113
+Story 1剧情,C38://2019
+Story 2剧情,C38://2020
+Story 3剧情,C38://2021
+Story 4剧情,C38://2011
+Story 5剧情,C38://2013
+Story 7剧情,C38://2015
+Story 6剧情,C38://2010
+Story 8剧情,C38://2018
+Asia HD亚洲无码1,C38://2022
+Asia HD亚洲无码2,C38://2023
+Asia HD亚洲无码3,C38://2024
+Asia HD亚洲无码4,C38://2025
+Asia HD亚洲无码5,C38://2026
+Asia HD亚洲无码6,C38://2029
+Asia HD亚洲无码7,C38://2028
+European欧美无码1,C38://2030
+European欧美无码2,C38://2031
+European欧美无码3,C38://2032
+European欧美无码4,C38://2027
+厕所偷拍,C38://2007
+黄色直播,C38://2009
+主播与大哥,C38://2017
+熟女与嫖客,C38://2016
