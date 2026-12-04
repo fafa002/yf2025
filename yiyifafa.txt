@@ -1552,6 +1552,17 @@ NewKID4,https://stream.ads.ottera.tv/playlist.m3u8?network_id=872
 RNA,http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
 
 广东荔枝网,#genre#
+广东卫视,http://173.208.234.146/live/nfws.m3u8
+广东珠江,http://173.208.234.146/live/gdzj.m3u8
+广东体育,http://173.208.234.146/live/gdty.m3u8
+广东新闻,http://173.208.234.146/live/gdxw.m3u8
+广东民生,http://173.208.234.146/live/gdgg.m3u8
+广东科教,http://173.208.234.146/live/gdtvs1.m3u8
+广东影视,http://173.208.234.146/live/gdtvs4.m3u8
+广东少儿,http://173.208.234.146/live/gdtvs5.m3u8
+大湾区卫视,http://173.208.234.146/live/nfwsitv.m3u8
+广东珠江,http://173.208.234.146/live/gdzjitv.m3u8
+
 广东珠江,video://http://v.douyin.com/ify6pffn/
 广东珠江,webview://http://gdtv.cn/tvChannelDetail/44
 大湾区卫视,webview://http://gdtv.cn/tvChannelDetail/51
