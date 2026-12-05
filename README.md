@@ -6,6 +6,7 @@
 
 安装教程
 酷9壳接口订阅地址
+
 https://cdn.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
 https://fastly.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
 https://hk.gh-proxy.com/github.com/fafa002/yf2025/blob/main/yiyifafa.txt
