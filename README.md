@@ -4,8 +4,7 @@
 介绍
 易發免费无广告，也无任何收费会员制倾向，请不要相信任何破解或者收费信息 只有Android手机版以及TV版，后面会逐步取消内置内容，你可以通过以下接口尝试自己接口进行添加
 
-安装教程
-酷9壳接口订阅地址
+安装教程 酷9壳接口订阅地址
 
 https://cdn.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
 https://fastly.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
