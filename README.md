@@ -8,6 +8,7 @@
 
 https://cdn.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
 https://fastly.jsdelivr.net/gh/fafa002/yf2025@main/yiyifafa.txt
+
 https://hk.gh-proxy.com/github.com/fafa002/yf2025/blob/main/yiyifafa.txt
 https://gh.dpik.top/https://github.com/fafa002/yf2025/blob/main/yiyifafa.txt
 https://gh-proxy.org/https://github.com/fafa002/yf2025/blob/main/yiyifafa.txt
